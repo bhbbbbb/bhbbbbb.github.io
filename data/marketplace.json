@@ -1,17 +1,17 @@
 {
   "https://marketplace.visualstudio.com/items?itemName=bhbbbbb.vscode-autohotkey-ahkdoc": {
-    "snapshotAt": "2026-11-22T10:38:42.406Z",
+    "snapshotAt": "2026-11-29T11:24:28.381Z",
     "statistics": {
       "onpremDownloads": null,
       "averagerating": 5,
-      "weightedRating": 4.494780685014248,
-      "install": 1875,
+      "weightedRating": 4.494876682603762,
+      "install": 1876,
       "trendingdaily": 0,
       "ratingcount": 1,
-      "trendingmonthly": 0.10666666666666667,
+      "trendingmonthly": 0.15991471215351813,
       "updateCount": 18,
-      "downloadCount": 334,
-      "trendingweekly": 0
+      "downloadCount": 338,
+      "trendingweekly": 0.053304904051172705
     }
   }
 }
